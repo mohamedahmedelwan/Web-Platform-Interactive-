@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>حاسبة التقدير</title>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/java.js"></script>
+</head>
+<body>
+    <div class="app">
+        <div class="intro">
+        <div>
+            <span class="brand">حاسبة التقدير</span>
+            <h1>اعرف تقديرك<br>في ثانية.</h1>
+            <p class="lead">اكتب مجموعك من 100 وهتظهر لك النتيجة فوراً.</p>
+        </div>
+        <ul class="scale">
+        <li data-g="A+"><b>A+</b><span>95 – 100</span></li>
+        <li data-g="A"><b>A</b><span>90 – 94</span></li>
+        <li data-g="B+"><b>B+</b><span>85 – 89</span></li>
+        <li data-g="B"><b>B</b><span>80 – 84</span></li>
+        <li data-g="C+"><b>C+</b><span>75 – 79</span></li>
+        <li data-g="C"><b>C</b><span>70 – 74</span></li>
+        <li data-g="D"><b>D</b><span>50 – 69</span></li>
+        <li data-g="F"><b>F</b><span>أقل من 50</span></li>
+        </ul>
+        </div>
+        <div class="panel">
+        <div class="panel-top">
+            <h2>مجموعك</h2>
+            <button class="link" onclick="welcome()">قول مرحباً</button>
+        </div>
+        <label for="score">اكتب نتيجتك</label>
+        <div class="input-wrap">
+        <input id="score" type="number" placeholder="مثال: 85" style="text-align: center;">
+        <span class="suffix"> 100/</span>
+        </div>
+        <button class="btn" onclick="know()">اعرف نتيجتي</button>
+        <div class="result-card">
+        <p class="result-title">نتيجتك</p>
+        <div id="result"></div>
+        </div>
+        </div>
+    </div>
+</body>
+</html>
